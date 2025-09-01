@@ -1,0 +1,17 @@
+body{
+    background-color: #ac3c5a;
+}
+nav{
+    background-color: #272b5d;
+    text-align: center;
+    padding: 20px;
+}
+a{
+    font-size: 25px;
+    color: #fff;
+    text-decoration: none;
+}
+a:hover{
+    color: gold;
+    text-decoration: underline;
+}
